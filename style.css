@@ -1,0 +1,51 @@
+:root {
+    color-scheme: dark;
+    font-family: system-ui, sans-serif;
+    background: #080e16;
+    color: #dce5ef;
+}
+
+body {
+    max-width: 850px;
+    margin: 80px auto;
+    padding: 24px;
+    line-height: 1.8;
+}
+
+h1 {
+    color: #00e5b0;
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+}
+
+h2 {
+    color: #00c8e8;
+}
+
+a {
+    color: #00e5b0;
+}
+
+nav {
+    padding: 20px 0;
+    border-bottom: 1px solid #263648;
+}
+
+nav a {
+    margin-right: 24px;
+}
+
+footer {
+    margin-top: 60px;
+    padding-top: 20px;
+    border-top: 1px solid #263648;
+    color: #8294a8;
+}
+
+.panel {
+    background: #101b28;
+    border: 1px solid #263648;
+    border-radius: 12px;
+    padding: 28px;
+    margin: 30px 0;
+}
